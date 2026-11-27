@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Garrett | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f5f7fa;
+    color: #333;
+}
+
+header {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 3rem;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #111827;
+    text-align: center;
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 3rem 1rem;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.1);
+}
+
+.profile-pic {
+    width: 200px;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 20px;
+}
+
+.project img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+footer {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Garrett [Last Name]</h1>
+    <p>Fire Alarm Systems Specialist | Project Management Student | Technology Enthusiast</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <!-- Replace with your photo -->
+    <img src="profile.jpg" alt="Professional Photo" class="profile-pic">
+
+    <div class="card">
+        <p>
+            I am a technical professional with experience in fire alarm
+            systems, project support, troubleshooting, installation,
+            programming, and system integration. My interests include
+            software development, networking, automation, and project
+            management. I enjoy learning new technologies and finding
+            practical solutions to complex challenges.
+        </p>
+
+        <br>
+
+        <p>
+            View my GitHub:
+            <a href="https://github.com/yourusername" target="_blank">
+                GitHub Profile
+            </a>
+        </p>
+
+        <p>
+            View my LinkedIn:
+            <a href="https://linkedin.com/in/yourprofile" target="_blank">
+                LinkedIn Profile
+            </a>
+        </p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Portfolio Projects</h2>
+
+    <div class="projects">
+
+        <!-- PROJECT 1 -->
+        <div class="card project">
+            <img src="project1.jpg" alt="Project 1 Screenshot">
+
+            <h3>Project Name #1</h3>
+
+            <p>
+                Short description of the project.
+                Explain what it does and what technologies were used.
+            </p>
+
+            <a class="btn"
+               href="https://github.com/yourusername/project1"
+               target="_blank">
+               README
+            </a>
+
+            <a class="btn"
+               href="https://yourprojectdemo.com"
+               target="_blank">
+               Live Demo
+            </a>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="card project">
+            <img src="project2.jpg" alt="Project 2 Screenshot">
+
+            <h3>Project Name #2</h3>
+
+            <p>
+                Short description of this project.
+            </p>
+
+            <a class="btn"
+               href="https://github.com/yourusername/project2"
+               target="_blank">
+               README
+            </a>
+
+            <a class="btn"
+               href="#">
+               Demo
+            </a>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="card project">
+            <img src="project3.jpg" alt="Project 3 Screenshot">
+
+            <h3>Project Name #3</h3>
+
+            <p>
+                Short description of this project.
+            </p>
+
+            <a class="btn"
+               href="https://github.com/yourusername/project3"
+               target="_blank">
+               README
+            </a>
+
+            <a class="btn"
+               href="#">
+               Demo
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section id="resume">
+    <h2>Resume</h2>
+
+    <div class="card">
+        <p>
+            Download a PDF copy of my resume:
+        </p>
+
+        <a class="btn"
+           href="Garrett_Resume.pdf"
+           download>
+           Download Resume PDF
+        </a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Information</h2>
+
+    <div class="card">
+        <p>Email: your@email.com</p>
+        <p>GitHub: https://github.com/yourusername</p>
+        <p>LinkedIn: https://linkedin.com/in/yourprofile</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Garrett | Professional Portfolio</p>
+</footer>
+
+</body>
+</html>
